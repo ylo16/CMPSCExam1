@@ -1,0 +1,12 @@
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #444866;
+    padding: 5px;}
+.page {
+    border: 1px solid #26b292;
+    background-color: #efefef;
+    padding: inherit;}
